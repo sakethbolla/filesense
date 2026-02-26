@@ -1,0 +1,39 @@
+{
+  "model": "gpt-4o-mini",
+  "batchSize": 20,
+  "maxFiles": 500,
+  "temperature": 0.2,
+  "defaultCategories": [
+    "Documents",
+    "Images",
+    "Videos",
+    "Audio",
+    "Code",
+    "Archives",
+    "Finance",
+    "Projects",
+    "Personal",
+    "Misc"
+  ],
+  "excludePatterns": [
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".vs",
+    "bin",
+    "obj"
+  ],
+  "includeHidden": false,
+  "alerts": {
+    "sortComplete": true,
+    "largeFolder": true,
+    "largeFolderThreshold": 100,
+    "destructiveAction": true,
+    "apiCostWarning": true,
+    "apiCostThreshold": 0.50
+  },
+  "undo": {
+    "maxHistory": 50,
+    "logDirectory": "./logs"
+  }
+}

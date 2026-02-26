@@ -1,0 +1,42 @@
+{
+  "Documents": {
+    "extensions": [".pdf", ".doc", ".docx", ".txt", ".rtf", ".odt"],
+    "description": "Text documents, reports, papers"
+  },
+  "Images": {
+    "extensions": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".heic", ".webp"],
+    "description": "Photos, screenshots, graphics"
+  },
+  "Videos": {
+    "extensions": [".mp4", ".avi", ".mov", ".mkv", ".wmv", ".flv"],
+    "description": "Video recordings, clips"
+  },
+  "Audio": {
+    "extensions": [".mp3", ".wav", ".flac", ".aac", ".ogg", ".m4a"],
+    "description": "Music, podcasts, recordings"
+  },
+  "Code": {
+    "extensions": [".py", ".js", ".ts", ".rs", ".go", ".java", ".sh", ".ps1", ".sql", ".html", ".css"],
+    "description": "Source code, scripts"
+  },
+  "Archives": {
+    "extensions": [".zip", ".tar", ".gz", ".rar", ".7z"],
+    "description": "Compressed files"
+  },
+  "Finance": {
+    "extensions": [],
+    "description": "Invoices, receipts, tax documents \u2014 detected by AI from filename context"
+  },
+  "Projects": {
+    "extensions": [],
+    "description": "Project-specific groupings \u2014 detected by AI"
+  },
+  "Personal": {
+    "extensions": [],
+    "description": "Resumes, IDs, personal documents \u2014 detected by AI"
+  },
+  "Misc": {
+    "extensions": [],
+    "description": "Uncategorized files"
+  }
+}
